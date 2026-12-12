@@ -14,6 +14,6 @@
 ## Звук
 - «[Long Note Two](https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1100420)» — Kevin MacLeod (incompetech.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Выполнены нормализация, перекодирование и сведение с игрой. Для видео с этой музыкой сохраняйте указание автора, названия, изменений и ссылки на лицензию.
 - [Footsteps_Hallway.wav](https://freesound.org/people/georgisound/sounds/368834/) — georgisound, [child laughing.wav](https://freesound.org/people/ashjenx/sounds/135387/) — ashjenx, [Radio Noise.wav](https://freesound.org/people/RutgerMuller/sounds/50750/) — RutgerMuller. Freesound, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Фрагменты обработаны и сведены.
-- Голос Ильи синтезирован локально с помощью [Piper Denis](https://huggingface.co/rhasspy/piper-voices/blob/main/ru/ru_RU/denis/medium/MODEL_CARD). Датасет CC0. Звуки замка, стука, пульса и срыва изображения созданы для игры.
+- Голос Ильи синтезирован локально с помощью [Supertonic 3](https://huggingface.co/Supertone/supertonic-3), встроенный голос M5. Модель в поставку не входит. Звуки замка, стука, пульса и срыва изображения созданы для игры.
 
 [AgentFlows](https://agentflows.ru)
